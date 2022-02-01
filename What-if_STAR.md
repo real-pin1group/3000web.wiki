@@ -1,8 +1,8 @@
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star013.jpg)
 
-
-**时间，空间，现实
+```diff
+**时间，空间，现实**
 
 不仅仅是一个线性的进程
 
@@ -18,8 +18,9 @@
 
 跟随我 一起来思索…
 
-假如。。。？**
+**假如。。。？**
 
+```
 ***
 
 在遥远的羊毛大陆上，有几大势力，其中排名前三的东哥占据着这片大陆约100W平方英里的土地，实打实的超级大势力。
