@@ -1,7 +1,7 @@
 # What if ...? 之 羊毛世界篇（虎年大吉）
 
 ***
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star013.jpg)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star013.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star013.jpg)
 
 ```diff
 “ 时间，空间，现实 ”
@@ -29,7 +29,7 @@
 
 东哥大气，分配给辖内的民众（俗称：羊毛党）每人一小块土地用来养鸡，规定每天给鸡喂三餐、陪鸡玩各种小游戏、给鸡配种生蛋，这些鸡蛋都可以拿去东哥那里兑换不同类型的商品……此鸡场美其名曰：羊毛牧场。
 
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star010.jpg)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star010.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star010.jpg)
 
 但……是，羊毛党们天天忙着薅羊毛，哪里有空来打理牧场啊……
 
@@ -47,13 +47,13 @@
 
 2. 完整的养鸡任务包括喂鸡食（大白菜），和小鸡玩耍（扫鸡腿），割杂草，收鸡蛋，鸡鸡相亲等等；
 
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star006.jpg)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star006.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star006.jpg)
 
 3. 每天将割下的杂草打包卖掉，以备后续购买鸡食（大白菜）；
 
 4. 提供鸡场主自由的孵蛋选择权，小黄鸡、辣子鸡、椰子鸡和猪肚鸡等四种小鸡品种，任由搭配，最多6只，避免养鸡资源的浪费；
 
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star009.jpg)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star009.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star009.jpg)
 
 5. 帮助鸡场主参加东哥不定时举办的鸡蛋兑换大酬宾活动，抢兑各种豪华大礼包。  
 
@@ -91,7 +91,7 @@
 
 “我的小鸡呢……”
 
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star008.jpg)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star007.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star007.jpg)
 
 “我的母鸡呢……”
 
@@ -105,7 +105,7 @@
 
 "我的方牛牛也不见了……"
 
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star008.jpg)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star008.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star008.jpg)
 
 "我的鸡场栅栏门都锁住进不去了……"
 
@@ -131,7 +131,7 @@
 
 鸡场主们又一次陷入了深深的痛苦之中……
 
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star011.jpg)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star011.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star011.jpg)
 
 而此时，被鸡场主们心心念的星佬，究竟在哪里呢？
 
@@ -145,10 +145,11 @@
 
 “这下发达了，我宣布，偷撸星豪华大鸡场正式开业啦！”意气风发的星佬正站在自己的鸡场外仰头大笑着……
 
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star012.jpg)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star012.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star012.jpg)
 
 
 ***
+
 ```diff
 
 假如，星佬的养鸡指令箱内写进了判断：若鸡场无鸡，则不运行养鸡机器人，事情会变成什么样呢？     -- 观察者 三匹君
@@ -157,3 +158,5 @@
 ***
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/star888.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star888.jpg)
+
+***
