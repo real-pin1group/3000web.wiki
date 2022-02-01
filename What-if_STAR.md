@@ -149,8 +149,11 @@
 
 
 ***
-# 假如，星佬的养鸡指令箱内写进了判断：若鸡场无鸡，则不运行养鸡机器人，事情会变成什么样呢？  -- 观察者 三匹君
+```diff
 
+假如，星佬的养鸡指令箱内写进了判断：若鸡场无鸡，则不运行养鸡机器人，事情会变成什么样呢？     -- 观察者 三匹君
+
+```
 ***
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/star888.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star888.jpg)
