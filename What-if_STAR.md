@@ -25,7 +25,7 @@
 
 东哥大气，分配给辖内的民众（俗称：羊毛党）每人一小块土地用来养鸡，规定每天给鸡喂三餐、陪鸡玩各种小游戏、给鸡配种生蛋，这些鸡蛋都可以拿去东哥那里兑换不同类型的商品……此鸡场美其名曰：羊毛牧场。
 
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star005.jpg)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star010.jpg)
 
 但……是，羊毛党们天天忙着薅羊毛，哪里有空来打理牧场啊……
 
@@ -34,6 +34,8 @@
 但……是，羊毛党们谁又会制造指令箱呢，他们发布江湖重赏令：凡是能够提供专业养鸡指令箱的人，就能获得相当的饭粒作为报酬。
 
 重赏令一出，大佬们纷纷带着他们的技术上门应聘了，最后脱颖而出的是一个叫 STAR工作室 的一人所有制公司，掌舵人身高八尺，腰围也是八尺，正所谓才高八斗，人送匪号：星星偷撸天下第一，星佬是也！
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star006.jpg)
 
 星佬的养鸡指令箱确实不同凡响：
 
@@ -125,6 +127,8 @@
 
 鸡场主们又一次陷入了深深的痛苦之中……
 
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star011.jpg)
+
 而此时，被鸡场主们心心念的星佬，究竟在哪里呢？
 
 “小黄鸡，310W只”
@@ -136,6 +140,7 @@
 “猪肚鸡，180W只”
 
 “这下发达了，我宣布，偷撸星豪华大鸡场正式开业啦！”意气风发的星佬正站在自己的鸡场外仰头大笑着……
+
 
 
 ***
