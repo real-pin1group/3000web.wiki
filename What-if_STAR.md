@@ -24,6 +24,8 @@
 
 东哥大气，分配给辖内的民众（俗称：羊毛党）每人一小块土地用来养鸡，规定每天给鸡喂三餐、陪鸡玩各种小游戏、给鸡配种生蛋，这些鸡蛋都可以拿去东哥那里兑换不同类型的商品……此鸡场美其名曰：羊毛牧场。
 
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star005.jpg)
+
 但……是，羊毛党们天天忙着薅羊毛，哪里有空来打理牧场啊……
 
 在寻寻觅觅千挑万选之后，他们找来可以免费使用的养鸡机器人，其中包括：青龙一号，JB v3/v4/v5等等，这些养鸡机器人电力充足，只需要装入养鸡指令箱就可以完成日常的养鸡任务。
@@ -37,6 +39,8 @@
 1. 每天安排养鸡机器人循环8次完整的养鸡任务，每隔3小时一次；
 
 2. 完整的养鸡任务包括喂鸡食（大白菜），和小鸡玩耍（扫鸡腿），割杂草，收鸡蛋，鸡鸡相亲等等；
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star006.jpg)
 
 3. 每天将割下的杂草打包卖掉，以备后续购买鸡食（大白菜）；
 
@@ -78,6 +82,8 @@
 
 “我的小鸡呢……”
 
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star008.jpg)
+
 “我的母鸡呢……”
 
 惊慌失措的零场主赶脚去找隔壁的其他鸡场主们，“你们快瞅瞅，小鸡鸡们还在吗，老天啊……”
@@ -89,6 +95,8 @@
 "我的母鸡呢……"
 
 "我的方牛牛也不见了……"
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star008.jpg)
 
 "我的鸡场栅栏门都锁住进不去了……"
 
