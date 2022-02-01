@@ -42,10 +42,7 @@
 
 4. 提供鸡场主自由的孵蛋选择权，小黄鸡、辣子鸡、椰子鸡和猪肚鸡等四种小鸡品种，任由搭配，最多6只，避免养鸡资源的浪费；
 
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg)
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star002.jpg)
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star003.jpg)
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star004.jpg)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star009.jpg)
 
 5. 帮助鸡场主参加东哥不定时举办的鸡蛋兑换大酬宾活动，抢兑各种豪华大礼包。  
 
