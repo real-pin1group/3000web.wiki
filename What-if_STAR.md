@@ -141,6 +141,7 @@
 
 “这下发达了，我宣布，偷撸星豪华大鸡场正式开业啦！”意气风发的星佬正站在自己的鸡场外仰头大笑着……
 
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star012.jpg)
 
 
 ***
