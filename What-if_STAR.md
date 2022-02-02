@@ -29,7 +29,7 @@
 
 东哥大气，分配给辖内的民众（俗称：羊毛党）每人一小块土地用来养鸡，规定每天给鸡喂三餐、陪鸡玩各种小游戏、给鸡配种生蛋，这些鸡蛋都可以拿去东哥那里兑换不同类型的商品……此鸡场美其名曰：羊毛牧场。
 
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star010.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star010.jpg)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star005.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star005.jpg)
 
 但……是，羊毛党们天天忙着薅羊毛，哪里有空来打理牧场啊……
 
@@ -39,7 +39,7 @@
 
 重赏令一出，大佬们纷纷带着他们的技术上门应聘了，最后脱颖而出的是一个叫 STAR工作室 的一人所有制公司，掌舵人身高八尺，腰围也是八尺，正所谓才高八斗，人送匪号：星星偷撸天下第一，星佬是也！
 
-![https://github.com/real-pin1group/3000web/blob/master/player_images/star001.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star006.jpg)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/star010.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/star010.jpg)
 
 星佬的养鸡指令箱确实不同凡响：
 
