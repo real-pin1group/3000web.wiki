@@ -1,7 +1,6 @@
 #### 玩转教程
 - [旁路由模式](https://github.com/pin1group/3000web/wiki/teach_panglu)
 - [固件下載](https://github.com/pin1group/3000web/wiki/Firmware)
-####
 - [N1教程](https://github.com/pin1group/3000web/wiki/teach_n1)  
 - [Pi教程](https://github.com/pin1group/3000web/wiki/teach_pi) 
 - [贝壳云 玩法](https://github.com/pin1group/3000web/wiki/player_beike)
