@@ -1,8 +1,3 @@
-#### [群安利](https://github.com/pin1group/3000web/wiki)
-* [群购信息区](https://github.com/pin1group/3000web/wiki#%E7%BE%A4%E8%B4%AD%E4%BF%A1%E6%81%AF%E5%8C%BA)
-* [优惠安利区](https://github.com/pin1group/3000web/wiki#%E4%BC%98%E6%83%A0%E5%AE%89%E5%88%A9%E5%8C%BA)
-
-
 #### 玩转教程
 - [旁路由模式](https://github.com/pin1group/3000web/wiki/teach_panglu)
 - [固件下載](https://github.com/pin1group/3000web/wiki/Firmware)
@@ -43,6 +38,9 @@
 
 
 
+#### [群安利]
+* [群购信息区](https://github.com/pin1group/3000web/wiki#%E7%BE%A4%E8%B4%AD%E4%BF%A1%E6%81%AF%E5%8C%BA)
+* [优惠安利区](https://github.com/pin1group/3000web/wiki#%E4%BC%98%E6%83%A0%E5%AE%89%E5%88%A9%E5%8C%BA)
 
 
 
