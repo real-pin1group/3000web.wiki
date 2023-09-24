@@ -13,9 +13,6 @@
 -  为群友们都能玩上数播系统，且为了防止**恶意盗链**与无限盘可能**翻车**造成的无法访问风险，本群特别提供了的谷歌云音乐盘的**在线试听租用服务**，服务详情可登陆TG群咨询获取：[点击此处](https://t.me/PIN1Group)
 
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Music_PIN1Group_202011.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Music_PIN1Group_202011.jpg)
-
-
 
 # 云音乐盘转存（不推荐）
 [返回目录](#目录)
